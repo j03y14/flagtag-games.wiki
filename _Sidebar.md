@@ -7,14 +7,17 @@
 - [Pull Request]()  
 - [Coding Convention]()  
 
-### :basecamp:  project base :basecamp:
+---
+### :basecamp: project base :basecamp:
 - [기술 스택]()  
 - [프로토 타입](https://www.figma.com/proto/Y1aH0WxdN1zvYu6MIt7qdx/Untitled?node-id=1%3A2&scaling=scale-down)
 - [DB 설계]()
 - [프론트엔드 폴더 구조]()
 - [백엔드 폴더 구조]()
 - [서비스 흐름, API]()
-
+---
+### 💻 tech sharing 💻
+- [CRA 없이 리액트 프로젝트 시작하기](https://github.com/j03y14/flagtag-games/wiki/CRA-%EC%97%86%EC%9D%B4-%EB%A6%AC%EC%95%A1%ED%8A%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0) 
 
 
 
