@@ -4,7 +4,7 @@
 ### 🤙 Rules 🤙
 - [Branch Strategy]()  
 - [Commit Message](https://github.com/j03y14/flagtag-games/wiki/Commit-message)  
-- [Pull Request]()  
+- [Pull Request](https://github.com/j03y14/flagtag-games/wiki/Pull-Request)  
 - [Coding Convention]()  
 
 ---
