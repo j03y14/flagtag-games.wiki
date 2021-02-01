@@ -9,7 +9,7 @@
 
 ---
 ### :basecamp: project base :basecamp:
-- [기술 스택]()  
+- [기술 스택](https://github.com/j03y14/flagtag-games/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)  
 - [프로토 타입](https://www.figma.com/file/Y1aH0WxdN1zvYu6MIt7qdx/Untitled?node-id=0%3A1)
 - [DB 설계]()
 - [프론트엔드 폴더 구조]()
