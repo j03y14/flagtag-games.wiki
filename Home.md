@@ -1,5 +1,7 @@
 # flagtag games
 
+## [Issue Backlog](https://docs.google.com/spreadsheets/d/193RZWcys2ZzGxZncWVPPfsXCJU9ZZUv_ooERzw1oE6o/edit#gid=0)
+
 ## Daily scrum
 | 주간회고  |  월  |  화  |  수  |  목  |  금  |
 | :-----: | :----: | :----: | :----: | :----: | :----: |
