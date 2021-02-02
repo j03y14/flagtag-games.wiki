@@ -14,7 +14,7 @@
 - [back log](https://docs.google.com/spreadsheets/d/193RZWcys2ZzGxZncWVPPfsXCJU9ZZUv_ooERzw1oE6o/edit#gid=0)
 - [DB 설계](https://github.com/j03y14/flagtag-games/wiki/DB-%EA%B5%AC%EC%A1%B0)
 - [디렉터리 구조](https://github.com/j03y14/flagtag-games/wiki/%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0)
-- [서비스 흐름, API]()
+- [API](https://github.com/j03y14/flagtag-games/wiki/api-%EC%84%A4%EA%B3%84)
 ---
 ### 💭 고민과 생각들 💭 
 - [DB 선택 이유 및 구조](https://github.com/j03y14/flagtag-games/wiki/DB-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0-%EB%B0%8F-%EA%B5%AC%EC%A1%B0)
