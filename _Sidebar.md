@@ -16,6 +16,9 @@
 - [폴더 구조](https://github.com/j03y14/flagtag-games/wiki/%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0)
 - [서비스 흐름, API]()
 ---
+### 💭 고민과 생각들 💭 
+- [DB 선택 이유 및 구조]
+---
 ### 💻 tech sharing 💻
 - [CRA 없이 리액트 프로젝트 시작하기](https://github.com/j03y14/flagtag-games/wiki/CRA-%EC%97%86%EC%9D%B4-%EB%A6%AC%EC%95%A1%ED%8A%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0) 
 - [서버 권한 관리 방법](https://github.com/j03y14/flagtag-games/wiki/%EC%84%9C%EB%B2%84-%EA%B6%8C%ED%95%9C-%EA%B4%80%EB%A6%AC-%EB%B0%A9%EB%B2%95)
