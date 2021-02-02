@@ -12,8 +12,7 @@
 - [기술 스택](https://github.com/j03y14/flagtag-games/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)  
 - [프로토 타입](https://www.figma.com/file/Y1aH0WxdN1zvYu6MIt7qdx/Untitled?node-id=0%3A1)
 - [DB 설계]()
-- [프론트엔드 폴더 구조]()
-- [백엔드 폴더 구조]()
+- [폴더 구조](https://github.com/j03y14/flagtag-games/wiki/%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0)
 - [서비스 흐름, API]()
 ---
 ### 💻 tech sharing 💻
