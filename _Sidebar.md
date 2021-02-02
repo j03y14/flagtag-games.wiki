@@ -13,7 +13,7 @@
 - [프로토 타입](https://www.figma.com/file/Y1aH0WxdN1zvYu6MIt7qdx/Untitled?node-id=0%3A1)
 - [back log](https://docs.google.com/spreadsheets/d/193RZWcys2ZzGxZncWVPPfsXCJU9ZZUv_ooERzw1oE6o/edit#gid=0)
 - [DB 설계](https://github.com/j03y14/flagtag-games/wiki/DB-%EA%B5%AC%EC%A1%B0)
-- [폴더 구조](https://github.com/j03y14/flagtag-games/wiki/%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0)
+- [디렉터리 구조](https://github.com/j03y14/flagtag-games/wiki/%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EA%B5%AC%EC%A1%B0)
 - [서비스 흐름, API]()
 ---
 ### 💭 고민과 생각들 💭 
