@@ -1,9 +1,9 @@
 ### PR
 
 ```
-## 개요
+## 관련 이슈
 ## 작업사항
-## 기타
+## 참고사항
 ```
 
 - PR, Issue에 assignee, label 등 tag
