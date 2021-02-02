@@ -10,6 +10,7 @@ commit
 
 # --- COMMIT END ---
 # <타입> 리스트
+#   init    : 초기 설정
 #   feat    : 기능 (새로운 기능)
 #   fix     : 버그 (버그 수정)
 #   refactor: 리팩토링
