@@ -1,6 +1,16 @@
 # flagtag games
 
-## [Issue Backlog](https://docs.google.com/spreadsheets/d/193RZWcys2ZzGxZncWVPPfsXCJU9ZZUv_ooERzw1oE6o/edit#gid=0)
+## Rules
+**팀 프로젝트를 진행하는데 기본이 되는 규칙**
+
+## Project base
+**프로젝트 서비스의 기본 설계**
+
+## 고민과 생각들
+**프로젝트를 진행하면서 겪었던 어려운 점이나 느낀점, 고민들**
+
+## tech sharing
+**팀이 공유를 하는 기술적인 내용**
 
 ## Daily 회고
 | 주간회고  |  월  |  화  |  수  |  목  |  금  |
