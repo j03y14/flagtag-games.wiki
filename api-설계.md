@@ -9,7 +9,7 @@
 
 
 ### 로그인
-- `POST /api/user/signIn`
+- `POST /api/user/signIn/:social`
 
 | request | response |
 | -------- | -------- |
