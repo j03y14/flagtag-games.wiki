@@ -22,6 +22,7 @@
 ---
 ### ❓ Trouble Shooting ❓
 - [trouble shooting](https://github.com/j03y14/flagtag-games/wiki/DB-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0-%EB%B0%8F-%EA%B5%AC%EC%A1%B0)
+- [CR,LF](https://github.com/j03y14/flagtag-games/wiki/CRLF,-LF-%EB%AC%B8%EC%A0%9C)
 ---
 ### 💻 Tech Sharing 💻
 - [CRA 없이 리액트 프로젝트 시작하기](https://github.com/j03y14/flagtag-games/wiki/CRA-%EC%97%86%EC%9D%B4-%EB%A6%AC%EC%95%A1%ED%8A%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0) 
