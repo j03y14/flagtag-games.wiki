@@ -1,5 +1,3 @@
-### package.json의 dependency와 dev-dependency
-
 dotenv를 리액트에서 사용하려다보니 require('dotenv') 부분에서 린트에러가 발생하였다.
 이를 해결하기 위한 방법으로 dotenv-webpack을 사용하게 됐는데, 두개 모두 인스톨을 하고 보니 dotenv는 dependencies에 있고, dotenv-webpack은 devDependencues에 있어서 의문을 가지게 되었다.
 
