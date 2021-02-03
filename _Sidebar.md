@@ -22,6 +22,8 @@
 ---
 ### ❓ Trouble Shooting ❓
 - [CR,LF](https://github.com/j03y14/flagtag-games/wiki/CRLF,-LF-%EB%AC%B8%EC%A0%9C)
+- [백엔드 절대경로 설정 오류](https://github.com/j03y14/flagtag-games/wiki/%EB%B0%B1%EC%97%94%EB%93%9C-%EC%A0%88%EB%8C%80%EA%B2%BD%EB%A1%9C-%EC%84%A4%EC%A0%95-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
+- [카카오 api 요청 오류](https://github.com/j03y14/flagtag-games/wiki/%EC%B9%B4%EC%B9%B4%EC%98%A4-%EB%A1%9C%EA%B7%B8%EC%9D%B8-api-%EC%9A%94%EC%B2%AD-%EC%98%A4%EB%A5%98)
 ---
 ### 💻 Tech Sharing 💻
 - [CRA 없이 리액트 프로젝트 시작하기](https://github.com/j03y14/flagtag-games/wiki/CRA-%EC%97%86%EC%9D%B4-%EB%A6%AC%EC%95%A1%ED%8A%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0) 
