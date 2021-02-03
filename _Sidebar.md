@@ -18,7 +18,7 @@
 ---
 ### 💭 고민과 생각들 💭 
 - [DB 선택 이유 및 구조](https://github.com/j03y14/flagtag-games/wiki/DB-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0-%EB%B0%8F-%EA%B5%AC%EC%A1%B0)
----
+
 ---
 ### ❓ Trouble Shooting ❓
 - [trouble shooting](https://github.com/j03y14/flagtag-games/wiki/DB-%EC%84%A0%ED%83%9D-%EC%9D%B4%EC%9C%A0-%EB%B0%8F-%EA%B5%AC%EC%A1%B0)
