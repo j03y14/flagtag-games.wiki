@@ -22,6 +22,6 @@
 ### 💻 tech sharing 💻
 - [CRA 없이 리액트 프로젝트 시작하기](https://github.com/j03y14/flagtag-games/wiki/CRA-%EC%97%86%EC%9D%B4-%EB%A6%AC%EC%95%A1%ED%8A%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0) 
 - [서버 권한 관리 방법](https://github.com/j03y14/flagtag-games/wiki/%EC%84%9C%EB%B2%84-%EA%B6%8C%ED%95%9C-%EA%B4%80%EB%A6%AC-%EB%B0%A9%EB%B2%95)
-
+- [몽구스](https://github.com/j03y14/flagtag-games/wiki/%EB%AA%BD%EA%B5%AC%EC%8A%A4)
 
 ---
