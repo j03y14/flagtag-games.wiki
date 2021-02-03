@@ -15,7 +15,7 @@
 
 ---
 
-## Daily 회고
+## Daily 회고 & trouble shooting ❓ 
 | 주간회고  |  월  |  화  |  수  |  목  |  금  |
 | :-----: | :----: | :----: | :----: | :----: | :----: |
 | [week1]() | day01 | [day02](https://github.com/j03y14/flagtag-games/wiki/day2-%ED%9A%8C%EA%B3%A0) | [day03]() | [day04]() | [day05]() |
