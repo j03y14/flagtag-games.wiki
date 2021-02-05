@@ -20,7 +20,7 @@
 ## 게임선택 관련?
 
 ### 게임 타입 가져오기
-- `GET /api/gameType`
+- `GET /api/gameTypes`
 
 | request | response |
 | -------- | -------- |
